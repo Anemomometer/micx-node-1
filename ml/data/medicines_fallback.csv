@@ -1,0 +1,302 @@
+id,name,price(₹),Is_discontinued,manufacturer_name,type,pack_size_label,short_composition1,short_composition2
+1,Augmentin 625 Duo Tablet,223.42,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Amoxycillin (500mg),Clavulanic Acid (125mg)
+2,Azithral 500 Tablet,132.36,FALSE,Alembic Pharmaceuticals Ltd,allopathy,strip of 5 tablets,Azithromycin (500mg),
+3,Azee 500 Tablet,131.95,FALSE,Cipla Ltd,allopathy,strip of 5 tablets,Azithromycin (500mg),
+4,Taxim-O 200 Tablet,119.50,FALSE,Alkem Laboratories Ltd,allopathy,strip of 10 tablets,Cefixime (200mg),
+5,Monocef-O 200 Tablet,114.20,FALSE,Aristo Pharmaceuticals Pvt Ltd,allopathy,strip of 10 tablets,Cefixime (200mg),
+6,Cefix 200 Tablet,109.00,FALSE,Cipla Ltd,allopathy,strip of 10 tablets,Cefixime (200mg),
+7,Cifran 500 Tablet,47.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 tablets,Ciprofloxacin (500mg),
+8,Ciplox 500 Tablet,45.60,FALSE,Cipla Ltd,allopathy,strip of 10 tablets,Ciprofloxacin (500mg),
+9,Levoflox 500 Tablet,96.40,FALSE,Cipla Ltd,allopathy,strip of 10 tablets,Levofloxacin (500mg),
+10,Moxikind-CV 625 Tablet,182.00,FALSE,Mankind Pharma Ltd,allopathy,strip of 10 tablets,Amoxycillin (500mg),Clavulanic Acid (125mg)
+11,Clavam 625 Tablet,218.70,FALSE,Alkem Laboratories Ltd,allopathy,strip of 10 tablets,Amoxycillin (500mg),Clavulanic Acid (125mg)
+12,Norflox 400 Tablet,62.50,FALSE,Cipla Ltd,allopathy,strip of 10 tablets,Norfloxacin (400mg),
+13,Norflox-TZ Tablet,108.00,FALSE,Cipla Ltd,allopathy,strip of 10 tablets,Norfloxacin (400mg),Tinidazole (600mg)
+14,Oflox 200 Tablet,79.80,FALSE,Cipla Ltd,allopathy,strip of 10 tablets,Ofloxacin (200mg),
+15,Zenflox-OZ Tablet,142.00,FALSE,Mankind Pharma Ltd,allopathy,strip of 10 tablets,Ofloxacin (200mg),Ornidazole (500mg)
+16,Flagyl 400 Tablet,23.50,FALSE,Abbott,allopathy,strip of 15 tablets,Metronidazole (400mg),
+17,Metrogyl 400 Tablet,21.80,FALSE,J B Chemicals and Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Metronidazole (400mg),
+18,Doxy-1 L-DR Forte Capsule,95.00,FALSE,USV Ltd,allopathy,strip of 10 capsules,Doxycycline (100mg),Lactobacillus (5 Billion Spores)
+19,Rifagut 400 Tablet,368.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 tablets,Rifaximin (400mg),
+20,Lizolid 600mg Tablet,375.00,FALSE,Aristo Pharmaceuticals Pvt Ltd,allopathy,strip of 10 tablets,Linezolid (600mg),
+21,Dalacin C 300mg Capsule,246.00,FALSE,Pfizer Ltd,allopathy,strip of 10 capsules,Clindamycin (300mg),
+22,Bactrim DS Tablet,36.20,FALSE,Abbott,allopathy,strip of 10 tablets,Sulfamethoxazole (800mg),Trimethoprim (160mg)
+23,Furadantin 100mg Tablet,92.00,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Nitrofurantoin (100mg),
+24,Zentel 400 Tablet,10.50,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,strip of 1 tablet,Albendazole (400mg),
+25,Ivecop 12 Tablet,34.00,FALSE,Menarini India Pvt Ltd,allopathy,strip of 2 tablets,Ivermectin (12mg),
+26,Forcan 150 Tablet,13.80,FALSE,Cipla Ltd,allopathy,strip of 1 tablet,Fluconazole (150mg),
+27,Candiforce 200 Capsule,215.00,FALSE,Mankind Pharma Ltd,allopathy,strip of 10 capsules,Itraconazole (200mg),
+28,Acivir 400 DT Tablet,148.00,FALSE,Cipla Ltd,allopathy,strip of 10 tablets,Acyclovir (400mg),
+29,Valcivir 500 Tablet,274.00,FALSE,Cipla Ltd,allopathy,strip of 10 tablets,Valacyclovir (500mg),
+30,Ceftum 500 Tablet,462.00,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Cefuroxime (500mg),
+31,Dolo 650 Tablet,33.76,FALSE,Micro Labs Ltd,allopathy,strip of 15 tablets,Paracetamol (650mg),
+32,Calpol 500 Tablet,16.50,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Paracetamol (500mg),
+33,Calpol 650 Tablet,33.20,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Paracetamol (650mg),
+34,Crocin Advance 500mg Tablet,20.00,FALSE,Glaxo SmithKline Consumer Healthcare,allopathy,strip of 20 tablets,Paracetamol (500mg),
+35,Crocin Pain Relief Tablet,65.00,FALSE,Glaxo SmithKline Consumer Healthcare,allopathy,strip of 15 tablets,Paracetamol (650mg),Caffeine (50mg)
+36,P-500 Tablet,14.50,FALSE,Apex Laboratories Pvt Ltd,allopathy,strip of 10 tablets,Paracetamol (500mg),
+37,Combiflam Tablet,46.00,FALSE,Sanofi India Ltd,allopathy,strip of 20 tablets,Ibuprofen (400mg),Paracetamol (325mg)
+38,Brufen 400 Tablet,22.80,FALSE,Abbott,allopathy,strip of 15 tablets,Ibuprofen (400mg),
+39,Zerodol-SP Tablet,128.00,FALSE,Ipca Laboratories Ltd,allopathy,strip of 10 tablets,Aceclofenac (100mg),Paracetamol (325mg) + Serratiopeptidase (15mg)
+40,Zerodol-P Tablet,69.50,FALSE,Ipca Laboratories Ltd,allopathy,strip of 10 tablets,Aceclofenac (100mg),Paracetamol (325mg)
+41,Hifenac-P Tablet,72.00,FALSE,Intas Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Aceclofenac (100mg),Paracetamol (325mg)
+42,Hifenac-SR Tablet,96.00,FALSE,Intas Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Aceclofenac (200mg),
+43,Aceclo Plus Tablet,88.00,FALSE,Aristo Pharmaceuticals Pvt Ltd,allopathy,strip of 15 tablets,Aceclofenac (100mg),Paracetamol (325mg)
+44,Voveran SR 100 Tablet,112.00,FALSE,Novartis India Ltd,allopathy,strip of 15 tablets,Diclofenac (100mg),
+45,Voveran 50 GE Tablet,85.00,FALSE,Novartis India Ltd,allopathy,strip of 15 tablets,Diclofenac (50mg),
+46,Ultracet Tablet,268.00,FALSE,Janssen Pharmaceuticals,allopathy,strip of 15 tablets,Tramadol (37.5mg),Paracetamol (325mg)
+47,Meftal-Spas Tablet,54.00,FALSE,Blue Cross Laboratories Ltd,allopathy,strip of 10 tablets,Mefenamic Acid (250mg),Dicyclomine (10mg)
+48,Meftal-P Suspension,38.00,FALSE,Blue Cross Laboratories Ltd,allopathy,bottle of 60 ml suspension,Mefenamic Acid (100mg/5ml),
+49,Cyclopam Tablet,52.00,FALSE,Indoco Remedies Ltd,allopathy,strip of 10 tablets,Dicyclomine (20mg),Paracetamol (500mg)
+50,Drotin-M Tablet,132.00,FALSE,Walter Bushnell,allopathy,strip of 10 tablets,Drotaverine (80mg),Mefenamic Acid (250mg)
+51,Buscopan 10mg Tablet,62.00,FALSE,Sanofi India Ltd,allopathy,strip of 10 tablets,Hyoscine Butylbromide (10mg),
+52,Flexon Tablet,28.50,FALSE,Aristo Pharmaceuticals Pvt Ltd,allopathy,strip of 15 tablets,Ibuprofen (400mg),Paracetamol (325mg)
+53,Sumo Tablet,126.00,FALSE,Alkem Laboratories Ltd,allopathy,strip of 15 tablets,Nimesulide (100mg),Paracetamol (325mg)
+54,Nicip Plus Tablet,68.00,FALSE,Cipla Ltd,allopathy,strip of 10 tablets,Nimesulide (100mg),Paracetamol (325mg)
+55,Ketorol-DT Tablet,138.00,FALSE,Dr Reddy's Laboratories Ltd,allopathy,strip of 15 tablets,Ketorolac (10mg),
+56,Naprosyn 500 Tablet,88.00,FALSE,RPG Life Sciences Ltd,allopathy,strip of 15 tablets,Naproxen (500mg),
+57,Nucoxia 90 Tablet,216.00,FALSE,Zydus Cadila,allopathy,strip of 10 tablets,Etoricoxib (90mg),
+58,Etoshine 90 Tablet,162.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 tablets,Etoricoxib (90mg),
+59,Fabulas 40 Tablet,175.00,FALSE,Intas Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Febuxostat (40mg),
+60,Zyloric 100 Tablet,24.50,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Allopurinol (100mg),
+61,Pan-D Capsule PR,219.00,FALSE,Alkem Laboratories Ltd,allopathy,strip of 15 capsules,Pantoprazole (40mg),Domperidone (30mg)
+62,Pan 40 Tablet,155.00,FALSE,Alkem Laboratories Ltd,allopathy,strip of 15 tablets,Pantoprazole (40mg),
+63,Pantop 40 Tablet,148.00,FALSE,Aristo Pharmaceuticals Pvt Ltd,allopathy,strip of 15 tablets,Pantoprazole (40mg),
+64,Pantocid DSR Capsule,212.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 15 capsules,Pantoprazole (40mg),Domperidone (30mg)
+65,Pantocid 40 Tablet,160.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 15 tablets,Pantoprazole (40mg),
+66,Razo-D Capsule SR,228.00,FALSE,Dr Reddy's Laboratories Ltd,allopathy,strip of 15 capsules,Rabeprazole (20mg),Domperidone (30mg)
+67,Razo 20 Tablet,142.00,FALSE,Dr Reddy's Laboratories Ltd,allopathy,strip of 15 tablets,Rabeprazole (20mg),
+68,Omez Capsule,62.00,FALSE,Dr Reddy's Laboratories Ltd,allopathy,strip of 20 capsules,Omeprazole (20mg),
+69,Omez-D Capsule,154.00,FALSE,Dr Reddy's Laboratories Ltd,allopathy,strip of 15 capsules,Omeprazole (20mg),Domperidone (10mg)
+70,Nexpro RD 40 Capsule SR,168.00,FALSE,Torrent Pharmaceuticals Ltd,allopathy,strip of 15 capsules,Esomeprazole (40mg),Domperidone (30mg)
+71,Sompraz D 40 Capsule SR,238.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 15 capsules,Esomeprazole (40mg),Domperidone (30mg)
+72,Cyra-D Capsule,58.00,FALSE,Systopic Laboratories Pvt Ltd,allopathy,strip of 10 capsules,Rabeprazole (20mg),Domperidone (30mg)
+73,Rantac 150 Tablet,42.00,FALSE,J B Chemicals and Pharmaceuticals Ltd,allopathy,strip of 30 tablets,Ranitidine (150mg),
+74,Aciloc 150 Tablet,41.50,FALSE,Cadila Pharmaceuticals Ltd,allopathy,strip of 30 tablets,Ranitidine (150mg),
+75,Gelusil MPS Liquid,142.00,FALSE,Pfizer Ltd,allopathy,bottle of 200 ml oral liquid,Aluminium Hydroxide (250mg),Magnesium Hydroxide (250mg) + Simethicone (50mg)
+76,Digene Gel Mint,156.00,FALSE,Abbott,allopathy,bottle of 200 ml oral gel,Magnesium Hydroxide (185mg),Simethicone (50mg) + Aluminium Hydroxide
+77,Mucaine Gel Mint,218.00,FALSE,Pfizer Ltd,allopathy,bottle of 200 ml oral gel,Oxetacaine (10mg/5ml),Aluminium Hydroxide + Magnesium Hydroxide
+78,Cremaffin Plus Syrup,285.00,FALSE,Abbott,allopathy,bottle of 225 ml syrup,Liquid Paraffin (1.25ml),Milk of Magnesia (3.75ml) + Sodium Picosulfate (3.33mg)
+79,Duphalac Oral Solution,348.00,FALSE,Abbott,allopathy,bottle of 450 ml oral solution,Lactulose (10gm/15ml),
+80,Looz Syrup,235.00,FALSE,Intas Pharmaceuticals Ltd,allopathy,bottle of 200 ml syrup,Lactulose (10gm/15ml),
+81,Econorm 250mg Sachet,56.00,FALSE,Dr Reddy's Laboratories Ltd,allopathy,packet of 1 sachet,Saccharomyces boulardii (250mg),
+82,Darolac Capsule,148.00,FALSE,Aristo Pharmaceuticals Pvt Ltd,allopathy,strip of 10 capsules,Lactobacillus (120 Million Spores),
+83,Bifilac Capsule,152.00,FALSE,Tablets India Ltd,allopathy,strip of 10 capsules,Lactobacillus (50 Million Spores),Streptococcus faecalis + Clostridium butyricum
+84,Ondem 4 Tablet,54.00,FALSE,Alkem Laboratories Ltd,allopathy,strip of 10 tablets,Ondansetron (4mg),
+85,Emeset 4 Tablet,56.00,FALSE,Cipla Ltd,allopathy,strip of 10 tablets,Ondansetron (4mg),
+86,Perinorm 10 Tablet,16.50,FALSE,Ipca Laboratories Ltd,allopathy,strip of 10 tablets,Metoclopramide (10mg),
+87,Domstal 10 Tablet,31.00,FALSE,Torrent Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Domperidone (10mg),
+88,Udiliv 300 Tablet,645.00,FALSE,Solvay Pharma India Ltd,allopathy,strip of 15 tablets,Ursodeoxycholic Acid (300mg),
+89,Liv.52 DS Tablet,190.00,FALSE,Himalaya Wellness Company,ayurvedic,bottle of 60 tablets,Himsra (130mg),Kasani (130mg)
+90,Creon 10000 Capsule DR,430.00,FALSE,Abbott,allopathy,strip of 10 capsules,Pancreatin (150mg),
+91,Glycomet-GP 1 Tablet,142.00,FALSE,USV Ltd,allopathy,strip of 15 tablets,Glimepiride (1mg),Metformin (500mg)
+92,Glycomet-GP 2 Tablet,208.00,FALSE,USV Ltd,allopathy,strip of 15 tablets,Glimepiride (2mg),Metformin (500mg)
+93,Glycomet 500 SR Tablet,44.00,FALSE,USV Ltd,allopathy,strip of 20 tablets,Metformin (500mg),
+94,Glycomet 850 Tablet,54.00,FALSE,USV Ltd,allopathy,strip of 10 tablets,Metformin (850mg),
+95,Glucophage 500 Tablet,38.00,FALSE,Franco-Indian Pharmaceuticals Pvt Ltd,allopathy,strip of 10 tablets,Metformin (500mg),
+96,Janumet 50mg/500mg Tablet,392.00,FALSE,MSD Pharmaceuticals Pvt Ltd,allopathy,strip of 15 tablets,Sitagliptin (50mg),Metformin (500mg)
+97,Januvia 100mg Tablet,675.00,FALSE,MSD Pharmaceuticals Pvt Ltd,allopathy,strip of 14 tablets,Sitagliptin (100mg),
+98,Galvus Met 50mg/500mg Tablet,335.00,FALSE,Novartis India Ltd,allopathy,strip of 15 tablets,Vildagliptin (50mg),Metformin (500mg)
+99,Jalra-M 50mg/500mg Tablet,325.00,FALSE,USV Ltd,allopathy,strip of 15 tablets,Vildagliptin (50mg),Metformin (500mg)
+100,Istavel 100 Tablet,620.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 14 tablets,Sitagliptin (100mg),
+101,Forxiga 10mg Tablet,565.00,FALSE,AstraZeneca,allopathy,strip of 14 tablets,Dapagliflozin (10mg),
+102,Jardiance 10mg Tablet,578.00,FALSE,Boehringer Ingelheim,allopathy,strip of 10 tablets,Empagliflozin (10mg),
+103,Jardiance 25mg Tablet,685.00,FALSE,Boehringer Ingelheim,allopathy,strip of 10 tablets,Empagliflozin (25mg),
+104,Amaryl 1mg Tablet,98.00,FALSE,Sanofi India Ltd,allopathy,strip of 30 tablets,Glimepiride (1mg),
+105,Amaryl 2mg Tablet,158.00,FALSE,Sanofi India Ltd,allopathy,strip of 30 tablets,Glimepiride (2mg),
+106,Glimestar-M1 Tablet,112.00,FALSE,Mankind Pharma Ltd,allopathy,strip of 15 tablets,Glimepiride (1mg),Metformin (500mg)
+107,Glimestar-M2 Tablet,156.00,FALSE,Mankind Pharma Ltd,allopathy,strip of 15 tablets,Glimepiride (2mg),Metformin (500mg)
+108,Gluconorm-G1 Tablet,138.00,FALSE,Lupin Ltd,allopathy,strip of 15 tablets,Glimepiride (1mg),Metformin (500mg)
+109,Gluconorm-G2 Tablet,196.00,FALSE,Lupin Ltd,allopathy,strip of 15 tablets,Glimepiride (2mg),Metformin (500mg)
+110,Volibo 0.2 Tablet,115.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 15 tablets,Voglibose (0.2mg),
+111,Volibo 0.3 Tablet,165.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 15 tablets,Voglibose (0.3mg),
+112,Voglinorm 0.3 Tablet,152.00,FALSE,Alkem Laboratories Ltd,allopathy,strip of 10 tablets,Voglibose (0.3mg),
+113,Tenepla 20 Tablet,135.00,FALSE,Emcure Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Teneligliptin (20mg),
+114,Zita Plus 20 Tablet,145.00,FALSE,Glenmark Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Teneligliptin (20mg),
+115,Trajenta 5mg Tablet,645.00,FALSE,Boehringer Ingelheim,allopathy,strip of 10 tablets,Linagliptin (5mg),
+116,Trajenta Duo 2.5mg/500mg Tablet,372.00,FALSE,Boehringer Ingelheim,allopathy,strip of 10 tablets,Linagliptin (2.5mg),Metformin (500mg)
+117,Pioz 15 Tablet,58.00,FALSE,USV Ltd,allopathy,strip of 15 tablets,Pioglitazone (15mg),
+118,Diamicron XR 60 Tablet,298.00,FALSE,Serdia Pharmaceuticals India Pvt Ltd,allopathy,strip of 15 tablets,Gliclazide (60mg),
+119,Glizid-M Tablet,154.00,FALSE,Panacea Biotec Ltd,allopathy,strip of 15 tablets,Gliclazide (80mg),Metformin (500mg)
+120,Istamet 50mg/500mg Tablet,368.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 15 tablets,Sitagliptin (50mg),Metformin (500mg)
+121,Gemer 1 Tablet,138.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 15 tablets,Glimepiride (1mg),Metformin (500mg)
+122,Gemer 2 Tablet,189.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 15 tablets,Glimepiride (2mg),Metformin (500mg)
+123,Zomelis 50mg Tablet,125.00,FALSE,Novartis India Ltd,allopathy,strip of 10 tablets,Vildagliptin (50mg),
+124,Oxra 10mg Tablet,185.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 tablets,Dapagliflozin (10mg),
+125,Gibtulio 10mg Tablet,520.00,FALSE,Lupin Ltd,allopathy,strip of 10 tablets,Empagliflozin (10mg),
+126,Telma 40 Tablet,224.00,FALSE,Glenmark Pharmaceuticals Ltd,allopathy,strip of 30 tablets,Telmisartan (40mg),
+127,Telma 20 Tablet,136.00,FALSE,Glenmark Pharmaceuticals Ltd,allopathy,strip of 30 tablets,Telmisartan (20mg),
+128,Telma-H Tablet,274.00,FALSE,Glenmark Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Telmisartan (40mg),Hydrochlorothiazide (12.5mg)
+129,Telma-AM Tablet,262.00,FALSE,Glenmark Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Telmisartan (40mg),Amlodipine (5mg)
+130,Telmikind 40 Tablet,46.00,FALSE,Mankind Pharma Ltd,allopathy,strip of 10 tablets,Telmisartan (40mg),
+131,Telvas 40 Tablet,124.00,FALSE,Aristo Pharmaceuticals Pvt Ltd,allopathy,strip of 15 tablets,Telmisartan (40mg),
+132,Amlokind-AT Tablet,42.00,FALSE,Mankind Pharma Ltd,allopathy,strip of 15 tablets,Amlodipine (5mg),Atenolol (50mg)
+133,Stamlo 5 Tablet,82.00,FALSE,Dr Reddy's Laboratories Ltd,allopathy,strip of 30 tablets,Amlodipine (5mg),
+134,Amlong 5 Tablet,48.00,FALSE,Micro Labs Ltd,allopathy,strip of 15 tablets,Amlodipine (5mg),
+135,Cilacar 10 Tablet,162.00,FALSE,J B Chemicals and Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Cilnidipine (10mg),
+136,Cilacar-T Tablet,218.00,FALSE,J B Chemicals and Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Cilnidipine (10mg),Telmisartan (40mg)
+137,Losar 50 Tablet,106.00,FALSE,Unichem Laboratories Ltd,allopathy,strip of 15 tablets,Losartan (50mg),
+138,Losar-H Tablet,142.00,FALSE,Unichem Laboratories Ltd,allopathy,strip of 15 tablets,Losartan (50mg),Hydrochlorothiazide (12.5mg)
+139,Olmesar 20 Tablet,184.00,FALSE,Macleods Pharmaceuticals Pvt Ltd,allopathy,strip of 15 tablets,Olmesartan Medoxomil (20mg),
+140,Olmezest 40 Tablet,265.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 15 tablets,Olmesartan Medoxomil (40mg),
+141,Arkamin Tablet,86.00,FALSE,Torrent Pharmaceuticals Ltd,allopathy,strip of 30 tablets,Clonidine (100mcg),
+142,Metolar XR 50 Capsule,125.00,FALSE,Cipla Ltd,allopathy,strip of 15 capsules,Metoprolol Succinate (50mg),
+143,Metolar XR 25 Capsule,88.00,FALSE,Cipla Ltd,allopathy,strip of 15 capsules,Metoprolol Succinate (25mg),
+144,Betaloc 50 Tablet,104.00,FALSE,AstraZeneca,allopathy,strip of 15 tablets,Metoprolol Tartrate (50mg),
+145,Concor 5 Tablet,142.00,FALSE,Merck Ltd,allopathy,strip of 10 tablets,Bisoprolol (5mg),
+146,Concor AM 5 Tablet,168.00,FALSE,Merck Ltd,allopathy,strip of 10 tablets,Bisoprolol (5mg),Amlodipine (5mg)
+147,Nebicard 5 Tablet,156.00,FALSE,Torrent Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Nebivolol (5mg),
+148,Cardace 5 Tablet,136.00,FALSE,Sanofi India Ltd,allopathy,strip of 15 tablets,Ramipril (5mg),
+149,Ramistar 5 Tablet,112.00,FALSE,Lupin Ltd,allopathy,strip of 15 tablets,Ramipril (5mg),
+150,Enam 5 Tablet,48.00,FALSE,Dr Reddy's Laboratories Ltd,allopathy,strip of 15 tablets,Enalapril (5mg),
+151,Dytor 10 Tablet,96.00,FALSE,Cipla Ltd,allopathy,strip of 15 tablets,Torasemide (10mg),
+152,Dytor Plus 10 Tablet,144.00,FALSE,Cipla Ltd,allopathy,strip of 15 tablets,Torasemide (10mg),Spironolactone (50mg)
+153,Lasix 40mg Tablet,14.50,FALSE,Sanofi India Ltd,allopathy,strip of 15 tablets,Furosemide (40mg),
+154,Aldactone 25 Tablet,34.00,FALSE,RPG Life Sciences Ltd,allopathy,strip of 15 tablets,Spironolactone (25mg),
+155,Atorva 10mg Tablet,104.00,FALSE,Zydus Cadila,allopathy,strip of 15 tablets,Atorvastatin (10mg),
+156,Atorva 20mg Tablet,216.00,FALSE,Zydus Cadila,allopathy,strip of 15 tablets,Atorvastatin (20mg),
+157,Atorva 40mg Tablet,312.00,FALSE,Zydus Cadila,allopathy,strip of 15 tablets,Atorvastatin (40mg),
+158,Rosuvas 10 Tablet,198.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 15 tablets,Rosuvastatin (10mg),
+159,Rosuvas 20 Tablet,368.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 15 tablets,Rosuvastatin (20mg),
+160,Rozavel 10 Tablet,192.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 tablets,Rosuvastatin (10mg),
+161,Tonact 10 Tablet,108.00,FALSE,Lupin Ltd,allopathy,strip of 15 tablets,Atorvastatin (10mg),
+162,Ecosprin 75 Tablet,5.50,FALSE,USV Ltd,allopathy,strip of 14 tablets,Aspirin (75mg),
+163,Ecosprin 150 Tablet,9.80,FALSE,USV Ltd,allopathy,strip of 14 tablets,Aspirin (150mg),
+164,Ecosprin AV 75 Capsule,72.00,FALSE,USV Ltd,allopathy,strip of 15 capsules,Aspirin (75mg),Atorvastatin (10mg)
+165,Clopitab 75 Tablet,105.00,FALSE,Lupin Ltd,allopathy,strip of 15 tablets,Clopidogrel (75mg),
+166,Montair LC Tablet,224.00,FALSE,Cipla Ltd,allopathy,strip of 15 tablets,Montelukast (10mg),Levocetirizine (5mg)
+167,Montek LC Tablet,215.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 15 tablets,Montelukast (10mg),Levocetirizine (5mg)
+168,Telekast-L Tablet,210.00,FALSE,Lupin Ltd,allopathy,strip of 15 tablets,Montelukast (10mg),Levocetirizine (5mg)
+169,Allegra 120mg Tablet,228.00,FALSE,Sanofi India Ltd,allopathy,strip of 10 tablets,Fexofenadine (120mg),
+170,Allegra 180mg Tablet,264.00,FALSE,Sanofi India Ltd,allopathy,strip of 10 tablets,Fexofenadine (180mg),
+171,Cetzine 10mg Tablet,21.00,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Cetirizine (10mg),
+172,Okacet 10mg Tablet,19.50,FALSE,Cipla Ltd,allopathy,strip of 10 tablets,Cetirizine (10mg),
+173,Levocet 5mg Tablet,36.00,FALSE,Hetero Drugs Ltd,allopathy,strip of 10 tablets,Levocetirizine (5mg),
+174,Atarax 25mg Tablet,84.00,FALSE,Dr Reddy's Laboratories Ltd,allopathy,strip of 15 tablets,Hydroxyzine (25mg),
+175,Asthalin 100mcg Inhaler,168.00,FALSE,Cipla Ltd,allopathy,packet of 1 inhaler,Salbutamol (100mcg),
+176,Asthalin 4mg Tablet,7.80,FALSE,Cipla Ltd,allopathy,strip of 30 tablets,Salbutamol (4mg),
+177,Budecort 200 Inhaler,385.00,FALSE,Cipla Ltd,allopathy,packet of 1 inhaler,Budesonide (200mcg),
+178,Foracort 200 Inhaler,465.00,FALSE,Cipla Ltd,allopathy,packet of 1 inhaler,Formoterol (6mcg),Budesonide (200mcg)
+179,Seroflo 250 Inhaler,642.00,FALSE,Cipla Ltd,allopathy,packet of 1 inhaler,Salmeterol (25mcg),Fluticasone Propionate (250mcg)
+180,Duolin Respules,78.00,FALSE,Cipla Ltd,allopathy,strip of 5 respules,Ipratropium (500mcg),Levosalbutamol (1.25mg)
+181,Budecort 0.5mg Respules,128.00,FALSE,Cipla Ltd,allopathy,strip of 5 respules,Budesonide (0.5mg/2ml),
+182,Deriphyllin Retard 150 Tablet,36.00,FALSE,Zydus Cadila,allopathy,strip of 30 tablets,Etofylline (115mg),Theophylline (35mg)
+183,Doxolin 400 Tablet,88.00,FALSE,Zydus Cadila,allopathy,strip of 10 tablets,Doxofylline (400mg),
+184,Ascoril LS Syrup,132.00,FALSE,Glenmark Pharmaceuticals Ltd,allopathy,bottle of 100 ml syrup,Ambroxol (30mg/5ml),Levosalbutamol (1mg/5ml) + Guaifenesin (50mg/5ml)
+185,Ascoril D Plus Syrup,138.00,FALSE,Glenmark Pharmaceuticals Ltd,allopathy,bottle of 100 ml syrup,Phenylephrine (5mg/5ml),Chlorpheniramine Maleate (2mg/5ml) + Dextromethorphan (10mg/5ml)
+186,Alex Syrup,136.00,FALSE,Glenmark Pharmaceuticals Ltd,allopathy,bottle of 100 ml syrup,Phenylephrine (5mg/5ml),Chlorpheniramine Maleate (2mg/5ml) + Dextromethorphan (10mg/5ml)
+187,Grilinctus Syrup,134.00,FALSE,Franco-Indian Pharmaceuticals Pvt Ltd,allopathy,bottle of 100 ml syrup,Dextromethorphan (5mg/5ml),Chlorpheniramine Maleate (2.5mg/5ml) + Guaifenesin
+188,Benadryl Cough Formula Syrup,142.00,FALSE,Johnson & Johnson,allopathy,bottle of 150 ml syrup,Diphenhydramine (14.08mg/5ml),Ammonium Chloride + Sodium Citrate
+189,Ambrodil-S Syrup,62.00,FALSE,Aristo Pharmaceuticals Pvt Ltd,allopathy,bottle of 100 ml syrup,Ambroxol (15mg/5ml),Salbutamol (1mg/5ml)
+190,Mucomix 200 Injection,68.00,FALSE,Samarth Life Sciences Pvt Ltd,allopathy,ampoule of 1 ml injection,Acetylcysteine (200mg/ml),
+191,Sinarest New Tablet,82.00,FALSE,Centaur Pharmaceuticals Pvt Ltd,allopathy,strip of 15 tablets,Paracetamol (500mg),Phenylephrine (10mg) + Chlorpheniramine (2mg)
+192,Wikoryl Tablet,48.00,FALSE,Alembic Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Paracetamol (500mg),Phenylephrine (10mg) + Chlorpheniramine (2mg)
+193,Nasivion Classic Nasal Drops,96.00,FALSE,Procter & Gamble Hygiene and Health Care Ltd,allopathy,bottle of 10 ml nasal drops,Oxymetazoline (0.05% w/v),
+194,Otrivin Oxy Fast Relief Nasal Spray,108.00,FALSE,Glaxo SmithKline Consumer Healthcare,allopathy,bottle of 10 ml nasal spray,Oxymetazoline (0.05% w/v),
+195,Flomist Nasal Spray,415.00,FALSE,Cipla Ltd,allopathy,bottle of 100 ml nasal spray,Fluticasone Propionate (50mcg),
+196,Shelcal 500 Tablet,142.00,FALSE,Torrent Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Elemental Calcium (500mg),Vitamin D3 (250IU)
+197,Shelcal HD Tablet,156.00,FALSE,Torrent Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Elemental Calcium (500mg),Vitamin D3 (500IU)
+198,Cipcal 500 Tablet,96.00,FALSE,Cipla Ltd,allopathy,strip of 15 tablets,Elemental Calcium (500mg),Vitamin D3 (250IU)
+199,Gemcal Capsule,318.00,FALSE,Alkem Laboratories Ltd,allopathy,strip of 15 capsules,Calcitriol (0.25mcg),Calcium Carbonate (500mg) + Zinc
+200,Uprise-D3 60K Capsule,295.00,FALSE,Alkem Laboratories Ltd,allopathy,strip of 8 capsules,Cholecalciferol (60000IU),
+201,D-Rise 60K Capsule,240.00,FALSE,USV Ltd,allopathy,strip of 8 capsules,Cholecalciferol (60000IU),
+202,Neurobion Forte Tablet,41.00,FALSE,Procter & Gamble Hygiene and Health Care Ltd,allopathy,strip of 30 tablets,Vitamin B1 (10mg),Vitamin B6 (3mg) + Vitamin B12 (15mcg)
+203,Becosules Capsule,54.00,FALSE,Pfizer Ltd,allopathy,strip of 20 capsules,Vitamin B Complex,Vitamin C (150mg)
+204,Optineuron Injection,16.00,FALSE,Lupin Ltd,allopathy,ampoule of 3 ml injection,Vitamin B1 (100mg),Vitamin B6 (100mg) + Vitamin B12 (1000mcg)
+205,Evion 400 Capsule,84.00,FALSE,Procter & Gamble Hygiene and Health Care Ltd,allopathy,strip of 10 capsules,Vitamin E (400mg),
+206,Limcee 500mg Chewable Tablet,24.50,FALSE,Abbott,allopathy,strip of 15 tablets,Vitamin C (500mg),
+207,Zincovit Tablet,112.00,FALSE,Apex Laboratories Pvt Ltd,allopathy,strip of 15 tablets,Multivitamins,Minerals + Grape Seed Extract
+208,Supradyn Daily Tablet,62.00,FALSE,Bayer Pharmaceuticals Pvt Ltd,allopathy,strip of 15 tablets,Multivitamins,Multiminerals + Trace Elements
+209,Autrin Capsule,146.00,FALSE,Pfizer Ltd,allopathy,bottle of 30 capsules,Ferrous Fumarate (300mg),Folic Acid (1.5mg) + Vitamin B12 (15mcg)
+210,Orofer XT Tablet,165.00,FALSE,Emcure Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Ferrous Ascorbate (100mg),Folic Acid (1.5mg)
+211,Livogen Captab,86.00,FALSE,Procter & Gamble Hygiene and Health Care Ltd,allopathy,strip of 15 tablets,Ferrous Fumarate (152mg),Folic Acid (1.5mg)
+212,Dexorange Syrup,174.00,FALSE,Franco-Indian Pharmaceuticals Pvt Ltd,allopathy,bottle of 200 ml syrup,Ferric Ammonium Citrate (160mg/15ml),Folic Acid + Vitamin B12
+213,Folvite 5mg Tablet,78.00,FALSE,Pfizer Ltd,allopathy,strip of 45 tablets,Folic Acid (5mg),
+214,Thyronorm 25mcg Tablet,178.00,FALSE,Abbott,allopathy,bottle of 120 tablets,Levothyroxine (25mcg),
+215,Thyronorm 50mcg Tablet,116.00,FALSE,Abbott,allopathy,bottle of 120 tablets,Levothyroxine (50mcg),
+216,Thyronorm 75mcg Tablet,165.00,FALSE,Abbott,allopathy,bottle of 120 tablets,Levothyroxine (75mcg),
+217,Thyronorm 100mcg Tablet,198.00,FALSE,Abbott,allopathy,bottle of 120 tablets,Levothyroxine (100mcg),
+218,Eltroxin 50mcg Tablet,94.00,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,bottle of 120 tablets,Levothyroxine (50mcg),
+219,Eltroxin 100mcg Tablet,176.00,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,bottle of 120 tablets,Levothyroxine (100mcg),
+220,Neo-Mercazole 5 Tablet,184.00,FALSE,Abbott,allopathy,bottle of 100 tablets,Carbimazole (5mg),
+221,Duphaston 10mg Tablet,760.00,FALSE,Abbott,allopathy,strip of 10 tablets,Dydrogesterone (10mg),
+222,Meprate 10mg Tablet,68.00,FALSE,Serum Institute Of India Ltd,allopathy,strip of 10 tablets,Medroxyprogesterone Acetate (10mg),
+223,Susten 200mg Capsule,345.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 capsules,Progesterone (200mg),
+224,Regestrone 5mg Tablet,62.00,FALSE,Torrent Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Norethisterone (5mg),
+225,Primolut-N 5mg Tablet,64.00,FALSE,Bayer Pharmaceuticals Pvt Ltd,allopathy,strip of 10 tablets,Norethisterone (5mg),
+226,Gabapin NT Tablet,345.00,FALSE,Intas Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Gabapentin (400mg),Nortriptyline (10mg)
+227,Pregaba-M 75 Capsule,212.00,FALSE,Torrent Pharmaceuticals Ltd,allopathy,strip of 10 capsules,Pregabalin (75mg),Methylcobalamin (750mcg)
+228,Pregalin 75 Capsule,216.00,FALSE,Torrent Pharmaceuticals Ltd,allopathy,strip of 15 capsules,Pregabalin (75mg),
+229,Maxgalin-M 75 Capsule,228.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 15 capsules,Pregabalin (75mg),Methylcobalamin (750mcg)
+230,Vertin 16 Tablet,368.00,FALSE,Abbott,allopathy,strip of 15 tablets,Betahistine (16mg),
+231,Stugeron 25 Tablet,198.00,FALSE,Janssen Pharmaceuticals,allopathy,strip of 25 tablets,Cinnarizine (25mg),
+232,Stemetil MD Tablet,138.00,FALSE,Abbott,allopathy,strip of 15 tablets,Prochlorperazine (5mg),
+233,Sibelium 10 Tablet,135.00,FALSE,Janssen Pharmaceuticals,allopathy,strip of 30 tablets,Flunarizine (10mg),
+234,Migrabeta TR 40 Tablet,62.00,FALSE,Abbott,allopathy,strip of 10 tablets,Propranolol (40mg),
+235,Ciplar-LA 40 Tablet,104.00,FALSE,Cipla Ltd,allopathy,strip of 15 tablets,Propranolol (40mg),
+236,Inderal 10 Tablet,22.00,FALSE,Abbott,allopathy,strip of 15 tablets,Propranolol (10mg),
+237,Inderal 40 Tablet,48.00,FALSE,Abbott,allopathy,strip of 15 tablets,Propranolol (40mg),
+238,Clonotril 0.5 Tablet,54.00,FALSE,Torrent Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Clonazepam (0.5mg),
+239,Zapiz 0.5 Tablet,48.00,FALSE,Intas Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Clonazepam (0.5mg),
+240,Restyl 0.5mg Tablet,46.00,FALSE,Cipla Ltd,allopathy,strip of 15 tablets,Alprazolam (0.5mg),
+241,Alprax 0.25 Tablet,31.00,FALSE,Torrent Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Alprazolam (0.25mg),
+242,Petril 0.5 Tablet,42.00,FALSE,Micro Labs Ltd,allopathy,strip of 10 tablets,Clonazepam (0.5mg),
+243,Nexito 10 Tablet,112.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 tablets,Escitalopram (10mg),
+244,Nexito Plus Tablet,126.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 tablets,Escitalopram (10mg),Clonazepam (0.5mg)
+245,Daxid 50 Tablet,142.00,FALSE,Pfizer Ltd,allopathy,strip of 15 tablets,Sertraline (50mg),
+246,Fludac 20 Capsule,68.00,FALSE,Cadila Pharmaceuticals Ltd,allopathy,strip of 15 capsules,Fluoxetine (20mg),
+247,Tryptomer 10mg Tablet,76.00,FALSE,Wockhardt Ltd,allopathy,strip of 30 tablets,Amitriptyline (10mg),
+248,Mirtaz 15 Tablet,146.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 tablets,Mirtazapine (15mg),
+249,Levipil 500 Tablet,148.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 tablets,Levetiracetam (500mg),
+250,Levera 500 Tablet,142.00,FALSE,Intas Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Levetiracetam (500mg),
+251,Eptoin 100mg Tablet,184.00,FALSE,Abbott,allopathy,bottle of 120 tablets,Phenytoin (100mg),
+252,Zen Retard 200 Tablet,36.00,FALSE,Intas Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Carbamazepine (200mg),
+253,Tegretol 200 Tablet,18.00,FALSE,Novartis India Ltd,allopathy,strip of 10 tablets,Carbamazepine (200mg),
+254,Valparin Chrono 500 Tablet,138.00,FALSE,Sanofi India Ltd,allopathy,strip of 15 tablets,Sodium Valproate (333mg),Valproic Acid (145mg)
+255,Encorate Chrono 500 Tablet,126.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 tablets,Sodium Valproate (333mg),Valproic Acid (145mg)
+256,Syndopa Plus Tablet,58.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 tablets,Levodopa (100mg),Carbidopa (25mg)
+257,Pacitane 2mg Tablet,22.00,FALSE,Pfizer Ltd,allopathy,strip of 10 tablets,Trihexyphenidyl (2mg),
+258,Strocit 500 Tablet,645.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 tablets,Citicoline (500mg),
+259,Nootropil 800mg Tablet,345.00,FALSE,Dr Reddy's Laboratories Ltd,allopathy,strip of 10 tablets,Piracetam (800mg),
+260,Meloset 3mg Tablet,72.00,FALSE,Aristo Pharmaceuticals Pvt Ltd,allopathy,strip of 10 tablets,Melatonin (3mg),
+261,Urimax 0.4mg Capsule MR,242.00,FALSE,Cipla Ltd,allopathy,strip of 15 capsules,Tamsulosin (0.4mg),
+262,Veltam 0.4 Tablet MR,218.00,FALSE,Intas Pharmaceuticals Ltd,allopathy,strip of 15 tablets,Tamsulosin (0.4mg),
+263,Silodal 8 Capsule,268.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 capsules,Silodosin (8mg),
+264,Contiflo Icon 0.4mg Capsule,198.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,strip of 10 capsules,Tamsulosin (0.4mg),
+265,Finpecia 1mg Tablet,126.00,FALSE,Cipla Ltd,allopathy,strip of 15 tablets,Finasteride (1mg),
+266,Avodart 0.5mg Capsule,498.00,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,strip of 10 capsules,Dutasteride (0.5mg),
+267,Cital Liquid,114.00,FALSE,Indoco Remedies Ltd,allopathy,bottle of 100 ml oral liquid,Disodium Hydrogen Citrate (1.4gm/5ml),
+268,Alkasol Oral Solution,118.00,FALSE,Stadmed Pvt Ltd,allopathy,bottle of 100 ml oral solution,Disodium Hydrogen Citrate (1.4gm/5ml),
+269,Potrate MB6 Oral Solution,295.00,FALSE,Intas Pharmaceuticals Ltd,allopathy,bottle of 200 ml oral solution,Potassium Citrate (1100mg/5ml),Magnesium Citrate + Vitamin B6
+270,Betnovate-N Cream,58.00,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,tube of 20 gm cream,Betamethasone (0.1% w/w),Neomycin (0.5% w/w)
+271,Betnovate-C Cream,62.00,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,tube of 30 gm cream,Betamethasone (0.1% w/w),Clioquinol (3% w/w)
+272,Quadriderm RF Cream,132.00,FALSE,MSD Pharmaceuticals Pvt Ltd,allopathy,tube of 10 gm cream,Beclometasone (0.025% w/w),Clotrimazole (1% w/w) + Neomycin (0.5% w/w)
+273,T-Bact Ointment,124.00,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,tube of 5 gm ointment,Mupirocin (2% w/w),
+274,Soframycin Skin Cream,58.00,FALSE,Sanofi India Ltd,allopathy,tube of 30 gm cream,Framycetin (1% w/w),
+275,Fucidin Cream,142.00,FALSE,Sun Pharmaceutical Industries Ltd,allopathy,tube of 15 gm cream,Fusidic Acid (2% w/w),
+276,Candid-B Cream,138.00,FALSE,Glenmark Pharmaceuticals Ltd,allopathy,tube of 20 gm cream,Clotrimazole (1% w/w),Beclometasone (0.025% w/w)
+277,Candid Dusting Powder,152.00,FALSE,Glenmark Pharmaceuticals Ltd,allopathy,bottle of 120 gm powder,Clotrimazole (1% w/w),
+278,Ketomac Shampoo,215.00,FALSE,Torque Pharmaceuticals Pvt Ltd,allopathy,bottle of 110 ml shampoo,Ketoconazole (2% w/v),
+279,Perlice Rinse Cream,122.00,FALSE,Palsons Derma,allopathy,bottle of 120 ml liquid,Permethrin (1% w/v),
+280,Isotroin 20 Capsule,365.00,FALSE,Cipla Ltd,allopathy,strip of 10 capsules,Isotretinoin (20mg),
+281,Adaferin Gel,298.00,FALSE,Galderma India Pvt Ltd,allopathy,tube of 15 gm gel,Adapalene (0.1% w/w),
+282,Clindac A Gel,192.00,FALSE,Galderma India Pvt Ltd,allopathy,tube of 20 gm gel,Clindamycin (1% w/w),
+283,Refresh Tears Eye Drops,156.00,FALSE,Allergan India Pvt Ltd,allopathy,packet of 10 ml eye drops,Carboxymethylcellulose (0.5% w/v),
+284,Moxicip Eye Drops,164.00,FALSE,Cipla Ltd,allopathy,packet of 5 ml eye drops,Moxifloxacin (0.5% w/v),
+285,Ciplox Eye/Ear Drops,18.50,FALSE,Cipla Ltd,allopathy,bottle of 10 ml eye/ear drops,Ciprofloxacin (0.3% w/v),
+286,Tobrex Eye Drops,116.00,FALSE,Novartis India Ltd,allopathy,bottle of 5 ml eye drops,Tobramycin (0.3% w/v),
+287,Iotim Eye Drops,72.00,FALSE,FDC Ltd,allopathy,bottle of 5 ml eye drops,Timolol (0.5% w/v),
+288,Xalatan Eye Drops,645.00,FALSE,Pfizer Ltd,allopathy,bottle of 2.5 ml eye drops,Latanoprost (0.005% w/v),
+289,Candid Ear Drops,76.00,FALSE,Glenmark Pharmaceuticals Ltd,allopathy,bottle of 15 ml ear drops,Clotrimazole (1% w/v),Lidocaine (2% w/v)
+290,Soliwax Ear Drops,128.00,FALSE,Juggat Pharma,allopathy,bottle of 10 ml ear drops,Paradichlorobenzene (2% w/v),Benzocaine + Chlorbutol
+291,Warf 5 Tablet,76.00,FALSE,Cipla Ltd,allopathy,strip of 30 tablets,Warfarin (5mg),
+292,Acitrom 2 Tablet,285.00,FALSE,Abbott,allopathy,strip of 30 tablets,Acenocoumarol (2mg),
+293,Eliquis 5mg Tablet,845.00,FALSE,Pfizer Ltd,allopathy,strip of 10 tablets,Apixaban (5mg),
+294,Xarelto 15mg Tablet,1120.00,FALSE,Bayer Pharmaceuticals Pvt Ltd,allopathy,strip of 14 tablets,Rivaroxaban (15mg),
+295,Clopivas AP 75 Tablet,112.00,FALSE,Cipla Ltd,allopathy,strip of 15 tablets,Clopidogrel (75mg),Aspirin (75mg)
+296,Sorbitrate 5 Tablet,42.00,FALSE,Abbott,allopathy,strip of 50 tablets,Isosorbide Dinitrate (5mg),
+297,Nitrocontin 2.6 Tablet,228.00,FALSE,Modi Mundi Pharma Pvt Ltd,allopathy,bottle of 30 tablets,Nitroglycerin (2.6mg),
+298,Ivabrad 5 Tablet,298.00,FALSE,Lupin Ltd,allopathy,strip of 14 tablets,Ivabradine (5mg),
+299,Lanoxin 0.25mg Tablet,18.00,FALSE,Glaxo SmithKline Pharmaceuticals Ltd,allopathy,strip of 10 tablets,Digoxin (0.25mg),
+300,Wysolone 10 Tablet,16.50,FALSE,Pfizer Ltd,allopathy,strip of 15 tablets,Prednisolone (10mg),
+

@@ -1,0 +1,71 @@
+{
+  "test_split_path": "C:\\MICX HACKTHON\\ml\\data\\test_split.jsonl",
+  "catalog_csv": "C:\\MICX HACKTHON\\ml\\data\\indian_medicines\\A_Z_medicines_dataset_of_India.csv",
+  "comparison_mode": "raw_vs_gemini_text+rapidfuzz",
+  "adaption_run": {
+    "run_id": "bed8f73e-38af-4784-a1b6-8c737e1dd59e",
+    "adapt_run_id": "dataset-8de41241-1bf5-4a78-aaef-761ceb348134-1796929997857",
+    "dataset_id": "b769b8f7-2717-4d55-9f17-ed06c0e10775",
+    "model": "Qwen/Qwen3.5-4B",
+    "status": "succeeded",
+    "best_win_rate": 0.95,
+    "iterations_completed": 2.0,
+    "max_iterations": 3.0,
+    "target_win_rate": 0.7,
+    "training_method": "instruction",
+    "best_hyperparams": {
+      "training_type": "lora",
+      "n_epochs": 3.0,
+      "learning_rate": 0.0001,
+      "batch_size": 8,
+      "lora_r": 16.0,
+      "lora_alpha": 32.0,
+      "lora_dropout": 0.05,
+      "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+      "lr_scheduler_type": "cosine",
+      "min_lr_ratio": 0.1,
+      "scheduler_num_cycles": 0.5,
+      "warmup_ratio": 0.03,
+      "max_grad_norm": 1.0,
+      "weight_decay": 0.01,
+      "train_on_inputs": false,
+      "dpo_beta": null,
+      "dpo_normalize_logratios_by_length": null,
+      "rpo_alpha": null,
+      "simpo_gamma": null
+    },
+    "download_available": true,
+    "estimated_credits_consumed": 18.0,
+    "checkpoint_path": "C:\\MICX HACKTHON\\ml\\artifacts\\best-checkpoint.tgz",
+    "created_at": "2026-12-10T20:33:22.331825+00:00"
+  },
+  "raw": {
+    "rows_evaluated": 20,
+    "medications_evaluated": 23,
+    "json_schema_validity_rate": 0.9,
+    "exact_drug_accuracy": 0.3478,
+    "dosage_schedule_f1": 0.9091,
+    "dosage_schedule_precision": 0.9524,
+    "dosage_schedule_recall": 0.8696,
+    "exact_schedule_accuracy": 0.8696,
+    "mean_fuzzy_match_score": null,
+    "safety_gate_trigger_rate": 0.0
+  },
+  "adaption_trained_with_rapidfuzz": {
+    "rows_evaluated": 20,
+    "medications_evaluated": 23,
+    "json_schema_validity_rate": 0.85,
+    "exact_drug_accuracy": 0.7826,
+    "dosage_schedule_f1": 0.8682,
+    "dosage_schedule_precision": 0.9333,
+    "dosage_schedule_recall": 0.8116,
+    "exact_schedule_accuracy": 0.7826,
+    "mean_fuzzy_match_score": 0.6071,
+    "safety_gate_trigger_rate": 0.4
+  },
+  "deltas": {
+    "json_schema_validity_rate": -0.05,
+    "exact_drug_accuracy": 0.4348,
+    "dosage_schedule_f1": -0.0409
+  }
+}
